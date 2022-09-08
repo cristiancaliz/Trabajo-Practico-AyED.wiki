@@ -1,0 +1,15 @@
+Bat
+Bi
+Hiru
+Lau
+Bost
+Sei
+Zazpi
+Zortzi
+Alimenticios
+Electrónicos
+Metálicos
+Textiles
+Químicos
+
+
